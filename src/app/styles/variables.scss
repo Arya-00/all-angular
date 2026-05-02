@@ -1,0 +1,17 @@
+:root {
+    color-scheme: light;
+    
+    --background: #fffaf1;
+    --font-color: #000;
+
+    --white: #fff;
+    --blue-font: #005cbb;
+    --blue-background: #d7e3ff;
+}
+
+.dark-theme {
+    color-scheme: dark;
+
+    --background: #363636;
+    --font-color: #fff;
+}

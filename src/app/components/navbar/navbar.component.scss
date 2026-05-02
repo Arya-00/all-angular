@@ -1,0 +1,57 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blue-background);
+    padding: 8px 12px;
+
+    .icon {
+        display: inline-block;
+        width: 24px;
+        height: 24px;
+
+        svg {
+            width: 100%;
+            height: 100%;
+            fill: currentColor;
+        }
+    }
+
+    ::ng-deep {
+        .mat-mdc-button {
+            flex-direction: row-reverse;
+        }
+    }
+
+    a {
+        color: var(--blue-font);
+
+        h1 {
+            font-family: "Doto", sans-serif;
+            font-variation-settings: "ROND" 100;
+            font-size: 22px;
+            word-spacing: -5px;
+        }
+
+        .docs-angular-logo,
+        .docs-github-logo {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    .btn-group {
+        gap: 10px;
+
+        button {
+            color: var(--blue-font);
+
+            ::ng-deep {
+                .mat-mdc-button {
+                    flex-direction: row;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}
